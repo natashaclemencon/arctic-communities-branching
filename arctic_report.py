@@ -35,8 +35,8 @@ print()
 
 # ---- 2. Overview ----
 
-print('Total number of communities:', len(communities))
-print('Total population:', communities['population'].sum())
+print('Total number of communities')
+print(f"Total population:, {communities['population'].sum()}")
 print()
 
 
